@@ -1,0 +1,6 @@
+{
+  "name": "NAVI Songbook",
+  "description": "NAVI 아티스트의 공식 노래책, 곡 목록 검색, 카테고리 필터 및 음원 감상 랜딩페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
