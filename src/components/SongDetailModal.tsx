@@ -47,17 +47,17 @@ export const SongDetailModal: React.FC<SongDetailModalProps> = ({
               referrerPolicy="no-referrer"
               className="w-36 h-36 rounded-2xl object-cover border dark:border-neutral-800 border-slate-200 shadow-xl shrink-0"
             />
-            <div className="flex-1 text-center sm:text-left">
+            <div className="flex-1 text-center sm:text-left min-w-0">
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-2">
                 <span className="px-3 py-1 rounded-full bg-[#bef264]/20 border border-[#bef264]/40 text-[#65a30d] dark:text-[#bef264] text-xs font-normal uppercase tracking-wider">
                   {song.genre}
                 </span>
               </div>
 
-              <h2 className="text-2xl sm:text-3xl font-medium dark:text-white text-slate-900 tracking-tight leading-snug my-2">
+              <h2 className="text-2xl sm:text-3xl font-medium dark:text-white text-slate-900 tracking-tight leading-snug my-2 break-words [word-break:break-word]">
                 {song.title}
               </h2>
-              <div className="flex items-center justify-center sm:justify-start gap-2 text-base font-normal dark:text-neutral-200 text-slate-700 mt-2">
+              <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 text-base font-normal dark:text-neutral-200 text-slate-700 mt-2 break-words [word-break:break-word]">
                 <span className="text-xs dark:text-neutral-400 text-slate-500 font-normal">가수:</span>
                 <span className="dark:text-[#bef264] text-[#65a30d] font-medium text-base">{song.artist}</span>
                 {song.originalArtist && (
@@ -74,17 +74,17 @@ export const SongDetailModal: React.FC<SongDetailModalProps> = ({
           </div>
 
           {/* Song Description */}
-          <div className="p-4 rounded-xl dark:bg-neutral-900/60 dark:border-neutral-800 bg-slate-100 border-slate-200 border text-xs sm:text-sm dark:text-neutral-300 text-slate-700 leading-relaxed">
+          <div className="p-4 rounded-xl dark:bg-neutral-900/60 dark:border-neutral-800 bg-slate-100 border-slate-200 border text-xs sm:text-sm dark:text-neutral-300 text-slate-700 leading-relaxed break-words [word-break:break-word] min-w-0">
             <h4 className="text-xs font-medium text-[#65a30d] dark:text-[#bef264] uppercase tracking-wider mb-1">About This Song</h4>
-            <p className="font-normal">{song.description}</p>
+            <p className="font-normal break-words [word-break:break-word] whitespace-pre-wrap">{song.description}</p>
           </div>
 
           {/* Full Lyrics */}
-          <div className="space-y-2">
+          <div className="space-y-2 min-w-0">
             <h4 className="text-xs font-medium dark:text-neutral-400 text-slate-500 uppercase tracking-wider">
               Lyrics (가사)
             </h4>
-            <div className="p-5 rounded-2xl dark:bg-[#0a0a0a] dark:border-neutral-800 bg-slate-50 border-slate-200 border text-sm dark:text-neutral-200 text-slate-800 leading-relaxed whitespace-pre-line tracking-normal font-normal">
+            <div className="p-5 rounded-2xl dark:bg-[#0a0a0a] dark:border-neutral-800 bg-slate-50 border-slate-200 border text-sm dark:text-neutral-200 text-slate-800 leading-relaxed whitespace-pre-line tracking-normal font-normal break-words [word-break:break-word]">
               {song.lyrics}
             </div>
           </div>
